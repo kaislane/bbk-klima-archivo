@@ -1,0 +1,27 @@
+BBK KLIMA — ARCHIVO DE PROPUESTAS
+=================================
+
+ABRIR
+1. Descomprime el ZIP completo.
+2. Abre index.html en Chrome, Firefox, Edge o Safari.
+3. No es necesario instalar nada ni tener un servidor para consultar el archivo.
+
+EDITAR
+Pulsa «Gestionar archivo». Puedes añadir, modificar o eliminar fichas, cambiar su estado, seleccionar una o varias temáticas, editar descripciones y hashtags, y cambiar imágenes.
+También puedes crear o modificar las listas de estados y temáticas.
+
+GUARDAR Y COMPARTIR
+Los cambios se conservan solo en el navegador y ordenador en el que se hicieron (localStorage). Usa «Exportar JSON» para hacer una copia. Usa «Importar JSON» para restaurar o transferir contenidos a otro navegador.
+Para establecer la versión actualizada como base para TODO el equipo, sustituye el contenido de data.js con: window.KLIMA_DATA = [contenido del array items exportado]; y actualiza las listas iniciales de app.js o utiliza un backend compartido.
+
+IMÁGENES
+Las imágenes iniciales están recortadas de las páginas de la memoria PDF facilitada. Son imágenes de referencia, no fotografías originales en máxima calidad. Puedes reemplazarlas editando la ruta de imagen por assets/nueva-imagen.jpg y guardando ese archivo dentro de la carpeta assets.
+
+PUBLICAR
+Sube index.html, styles.css, app.js, data.js y assets/ a un alojamiento web estático (Netlify, Vercel o cualquier servidor HTTP). El modo de edición sigue siendo LOCAL en cada navegador; la edición compartida requiere una base de datos o un CMS.
+
+IMPORTANTE
+Los estados reflejan la memoria de propuestas 2026, NO una situación real verificada ni aprobación posterior. Varias propuestas nuevas aparecen en ese documento como 'Novedad propuesta'; se han clasificado provisionalmente como 'Novedad', de forma editable. El estado 'Plug & play' está disponible pero no se ha asignado sin evidencia documental.
+
+DISEÑO
+Inspirado en la dirección visual de feeldot.com (tipografía contundente, grandes espacios blancos, acento magenta y fichas visuales), sin copiar el código original de esa web.
